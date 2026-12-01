@@ -1,8 +1,10 @@
+import 'package:baby_words_tracker/pages/new_auth_gate.dart';
 import 'package:baby_words_tracker/util/safe_synchronizer.dart';
 import 'package:baby_words_tracker/util/user_roles.dart';
 import 'package:collection/collection.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:path/path.dart';
 
 class AuthenticationService extends ChangeNotifier {
   final FirebaseAuth _firebaseAuthInstance;
@@ -73,6 +75,8 @@ class AuthenticationService extends ChangeNotifier {
   Future<void> signOut() async {
     try {
       await _firebaseAuthInstance.signOut();
+      Navigator.pushReplacement(
+        context as BuildContext, MaterialPageRoute(builder: (context) => NewAuthGate()));
       _user = null;
       _customClaims = null;
       notifyListeners();
