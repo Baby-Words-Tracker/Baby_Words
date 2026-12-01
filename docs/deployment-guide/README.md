@@ -20,7 +20,7 @@ This repository does not require any private API keys. The only keys that must b
 
 ## Deployment to Apple App Store
 
-Deploying to the App Store requires gaining access to an Apple Developer Account. Please ensure that this account is somehow tied to the sponsor (Lisa Hsin) or the LECS lab and NOT your personal account, as failure to do so results in the app not being accessible to the sponsor after you leave the project. If the app is deployed with a personal account it may be impossible for future teams to retrieve the deployed app. This is crucial with providing a name for the app once it’s published. A previous team used a personal account to put the app on TestFlight and as a result, the name ‘Wordbuds’ is no longer available for use on our end. An apple developer account should be provided to you if you ask the sponsor. If it is not, reach out to the professor immediately, as the process of obtaining an account can be lengthy. 
+Deploying to the App Store requires gaining access to an Apple Developer Account. Please ensure that this account is tied to the sponsor (Lisa Hsin) or the LECS lab and NOT your personal account, as failure to do so results in the app not being accessible to the sponsor after you leave the project. Failure to do so also means that hosting the app costs $99 a year, when we use the university's account, there are no additional costs for hosting on the App Store. If the app is deployed with a personal account it may be impossible for future teams to retrieve the deployed app. This is crucial with providing a name for the app once it’s published. An apple developer account should be provided to you if you ask the sponsor. If it is not, reach out to the professor immediately, as the process of obtaining an account can be lengthy. 
 
 Once an apple developer account is created and obtained, you’ll likely begin by placing the app onto TestFlight. [Apple's TestFlight documentation can be found here](https://developer.apple.com/testflight/). This is a fairly simple process, and more in depth instructions can be found in [testflight.md](/docs/deployment-guide/testflight.md) in this folder. 
 
@@ -40,7 +40,7 @@ Once the repository is versioned and signed, you are able to publish your app an
 
 ## Cost and Hosting Notes
 
-An apple developer account costs $99 per year. As this app has been hosted on the app store before, the sponsor should be aware of this cost, however it is vitally important to communicate this cost before deploying/re-deploying. Hosting on the Google play store should be free, given that the Google Play Console account is already setup. If the account is not setup, it is a one-time cost of $25.
+Since the Apple Developer Account is setup through the university, hosting on the Apple Store is free. Hosting on the Google play store should be free, given that the Google Play Console account is already setup. If the account is not setup, it is a one-time cost of $25.
 
 ## Additional Resources
 
