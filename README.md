@@ -42,3 +42,7 @@ A deployment guide can be found in the repo under `dev-docs/deployment.md`
 
 ## How to Test
 A testing guide can be found in the repo under `dev-docs/Testing Plan and Cases.pdf`
+
+# Demo
+
+Here is a short video walk through the app's current features: [Demo](https://youtu.be/lNedT3shsYY)
