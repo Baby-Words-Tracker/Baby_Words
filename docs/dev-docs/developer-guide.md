@@ -1,5 +1,7 @@
 # WordBuds Developer Guide
 
+Author: Gavin Ward
+
 This is the developer handoff guide for [Baby Words Tracker (WordBuds)](https://github.com/Baby-Words-Tracker/Baby_Words). It covers project setup, architecture, configuration, coding standards, troubleshooting, and local testing. **The development backend in this guide is the Firebase Emulator Suite, not the live research backend.**
 
 > **Emulator-support prerequisite:** The `USE_FIREBASE_EMULATORS` implementation was developed separately on `feature/firebase-emulators` (commit `edfe59a`). These instructions require that implementation to be in your checkout. Until it is merged or otherwise available to you, stop before launching the app: a checkout containing only the old commented-out `setupFirebaseEmulators()` call will ignore the flag and may connect to production. This documentation does not merge or publish that branch.
